@@ -1,3 +1,3 @@
-FROM netboxcommunity/netbox:v4.7.6
+FROM netboxcommunity/netbox:v4.7.7
 
 RUN /usr/local/bin/uv pip install --no-cache netbox-lists netbox-kea
